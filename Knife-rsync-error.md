@@ -1,2 +1,2 @@
-.chef/knife.rb
-  knife[:ssh_control_master]="no"
+.chef/knife.rb<br/>
+knife[:ssh_control_master]="no"
